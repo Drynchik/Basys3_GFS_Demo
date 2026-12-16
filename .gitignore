@@ -1,0 +1,26 @@
+# Папки с результатами сборки Vivado
+# Vivado generated
+*.jou
+*.log
+*.str
+*.tmp
+*.backup
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.srcs/sources_1/ip/*/  # если есть IP
+*.ltx
+#*.bit
+#*.bin
+*.dcp
+*.pb
+*.wdb
+*.wdf
+*.xpr.bak
+vivado*.log
+vivado*.jou
+NA/
